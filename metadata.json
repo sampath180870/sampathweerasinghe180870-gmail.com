@@ -1,0 +1,6 @@
+{
+  "name": "Serendib Trails",
+  "description": "Private Sri Lanka tours, chauffeur-driven sightseeing, 24/7 Colombo BIA airport transfers, and bespoke island itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

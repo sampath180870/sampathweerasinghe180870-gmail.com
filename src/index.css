@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6E2517;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #8C3B2B;
+  --color-on-primary-container: #FFFFFF;
+  --color-secondary: #2D6953;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #B1F0D4;
+  --color-on-secondary-container: #0F513C;
+  --color-tertiary: #004541;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #005F59;
+  --color-on-tertiary-container: #FFFFFF;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-background: #FCF9F4;
+  --color-on-background: #1C1C19;
+  --color-surface: #FCF9F4;
+  --color-surface-dim: #DCDAD5;
+  --color-surface-bright: #FCF9F4;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F6F3EE;
+  --color-surface-container: #F0EDE9;
+  --color-surface-container-high: #EBE8E3;
+  --color-surface-container-highest: #E5E2DD;
+  --color-on-surface: #1C1C19;
+  --color-surface-variant: #F8DCD7;
+  --color-on-surface-variant: #55423F;
+  --color-outline: #88726E;
+  --color-outline-variant: #DBC1BC;
+  --color-inverse-surface: #31302D;
+  --color-inverse-on-surface: #F3F0EB;
+  --color-inverse-primary: #FFB4A5;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.text-display-lg {
+  font-size: clamp(2.25rem, 4.2vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.text-headline-lg {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.text-title-lg {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.text-title-md {
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: 0.006em;
+  font-weight: 700;
+}
+
+.text-body-lg {
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  letter-spacing: 0.006em;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  letter-spacing: 0.012em;
+  font-weight: 700;
+}
+
+.text-label-sm {
+  font-size: 0.75rem;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+.text-mono-md {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
